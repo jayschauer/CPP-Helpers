@@ -1,0 +1,17 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Make: build",
+      "type": "shell",
+      "command": "make",
+      "args": [], // Add "clean" here for clean build every time
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$gcc"],
+      "detail": "Builds the project using Make"
+    }
+  ]
+}
